@@ -1,0 +1,22 @@
+<body>
+    <form method="post" action="/Dia">
+
+            <label for="velocidade">Digite um numero</label><br>
+            <input type="text"  name="Dia" id="Dia" value="<%= valores.Dia %>"><br>
+
+            <input type="submit" value="Calcular">
+    </form>
+    
+    <% if(retorno){ %><!---caso retorno tenha conteudo  --> 
+
+        <h3>Resultado:</h3>
+        <span><%= retorno %></span>
+        
+    <% }else{ <!--caso retono = null-->} %>
+
+        <h3>Não temos dados de retorno</h3>
+
+    <% } %>
+
+
+</body>
